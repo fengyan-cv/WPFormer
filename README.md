@@ -15,13 +15,15 @@ This is the official code repository for "Wavelet and Prototype Augmented Query-
 
 ## 3. Results on SOD
 
+| Model | Dataset | Smeasure ↑ | adpEm ↑ | adpFm ↑ | meanEm ↑ | meanFm ↑ | MAE ↓ | wFmeasure ↑ | maxFm ↑ | maxEm ↑ |
+|:------|:--------|:----------:|:-------:|:-------:|:--------:|:--------:|:-----:|:-----------:|:-------:|:-------:|
+| WPFormer | DUT-O    | 0.875 | 0.912 | 0.834 | 0.909 | 0.833 | 0.042 | 0.825 | 0.844 | 0.913 |
+| WPFormer | DUTS-TE  | 0.925 | 0.959 | 0.910 | 0.960 | 0.912 | 0.021 | 0.909 | 0.924 | 0.963 |
+| WPFormer | HKU-IS   | 0.939 | 0.974 | 0.942 | 0.971 | 0.941 | 0.019 | 0.938 | 0.952 | 0.974 |
+| WPFormer | ECSSD    | 0.948 | 0.971 | 0.955 | 0.971 | 0.954 | 0.019 | 0.951 | 0.962 | 0.975 |
+| WPFormer | SOD      | 0.833 | 0.865 | 0.865 | 0.871 | 0.866 | 0.076 | 0.824 | 0.873 | 0.887 |
+| WPFormer | PASCAL-S | 0.884 | 0.923 | 0.874 | 0.926 | 0.874 | 0.048 | 0.863 | 0.886 | 0.930 |
 
-{'model': 'WPFORMER', 'dataset': 'DUT-O', 'Smeasure': '0.875', 'adpEm': '0.912', 'adpFm': '0.834', 'meanEm': '0.909', 'meanFm': '0.833', 'MAE': '0.042', 'wFmeasure': '0.825', 'maxFm': '0.844', 'maxEm': '0.913'}
-{'model': 'WPFORMER', 'dataset': 'DUTS-TE', 'Smeasure': '0.925', 'adpEm': '0.959', 'adpFm': '0.910', 'meanEm': '0.960', 'meanFm': '0.912', 'MAE': '0.021', 'wFmeasure': '0.909', 'maxFm': '0.924', 'maxEm': '0.963'}
-{'model': 'WPFORMER', 'dataset': 'HKU-IS', 'Smeasure': '0.939', 'adpEm': '0.974', 'adpFm': '0.942', 'meanEm': '0.971', 'meanFm': '0.941', 'MAE': '0.019', 'wFmeasure': '0.938', 'maxFm': '0.952', 'maxEm': '0.974'}
-{'model': 'WPFORMER', 'dataset': 'ECSSD', 'Smeasure': '0.948', 'adpEm': '0.971', 'adpFm': '0.955', 'meanEm': '0.971', 'meanFm': '0.954', 'MAE': '0.019', 'wFmeasure': '0.951', 'maxFm': '0.962', 'maxEm': '0.975'}
-{'model': 'WPFORMER', 'dataset': 'SOD', 'Smeasure': '0.833', 'adpEm': '0.865', 'adpFm': '0.865', 'meanEm': '0.871', 'meanFm': '0.866', 'MAE': '0.076', 'wFmeasure': '0.824', 'maxFm': '0.873', 'maxEm': '0.887'}
-{'model': 'WPFORMER', 'dataset': 'PASCAL-S', 'Smeasure': '0.884', 'adpEm': '0.923', 'adpFm': '0.874', 'meanEm': '0.926', 'meanFm': '0.874', 'MAE': '0.048', 'wFmeasure': '0.863', 'maxFm': '0.886', 'maxEm': '0.930'}
 
 ## 4. Get Start
 
